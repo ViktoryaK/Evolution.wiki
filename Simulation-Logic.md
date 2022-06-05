@@ -11,4 +11,11 @@ Mutations also play an important role in population development and genome diver
 # Brain structure
 When each creature is randomly created, it receives a set of genes that consists of eighteen numbers. Each will affect the creature's behavior, decisions and actions. <br />
 Below you can see a finite-state machine that represents brain structure.
+<p align="center">
+  <img 
+    width="300"
+    height="300"
+    src="https://user-images.githubusercontent.com/91615687/172058743-b2bd0af5-e7b6-4ddd-9c2e-44bb7f438127.png"
+  >
+</p>
 ![brain](https://user-images.githubusercontent.com/91615687/172058743-b2bd0af5-e7b6-4ddd-9c2e-44bb7f438127.png)
