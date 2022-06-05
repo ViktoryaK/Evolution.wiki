@@ -13,8 +13,6 @@ When each creature is randomly created, it receives a set of genes that consists
 Below you can see a finite-state machine that represents brain structure.
 <p align="center">
   <img 
-    width="400"
-    height="700"
     src="https://user-images.githubusercontent.com/91615687/172058743-b2bd0af5-e7b6-4ddd-9c2e-44bb7f438127.png"
   >
 </p>
