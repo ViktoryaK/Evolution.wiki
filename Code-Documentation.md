@@ -6,5 +6,5 @@ Receives a list of organisms of the same species and divides them into pairs. Ea
 ## visualisation.py
 A list of organisms of each generation is passed to the image.
 ## phage.py
-
+Contains classes Phage and HunterPhage with ChloroPhage that inherit from Phage.
 ## transform_to_file.py
