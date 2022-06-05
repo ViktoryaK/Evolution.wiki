@@ -7,5 +7,7 @@ The direction is embedded in the genome during the organism's creation, as well 
 ### Reproducing
 At the end of a life cycle, organisms leave offspring, from 2 to 4. Still, not all of them manage to find a pair. If there isn't an organism of the same species at a certain distance, a creature will not be able to reproduce.
 ### Mutations
-Mutations also play an important role in population development. We set a certain probability of genome mutation.
+Mutations also play an important role in population development and genome diversity. A certain percentage of the probability of the offspring's genome being changed is set. In our case, it is 5%.
 # Brain structure
+When each creature is randomly created, it receives a set of genes that consists of eighteen numbers. Each stands for energy level, which for its part, will affect the creature's behavior, decisions and actions. <br />
+Below you can see a finite-state machine that represents brain structure.
