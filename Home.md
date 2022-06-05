@@ -1,4 +1,4 @@
 # Welcome to the Evolution Project wiki!
 ## What is it?
 The project's goal is to model evolutionary processes and predator-prey relations. In our implementation, there are two species: prey and hunters, which are guided by specific rules and logic embedded into the creatures' genomes. After setting a number of organisms (preys and predators separately), the total amount of cycles (actions/moves made by creatures) and the number of cycles for a single generation (in other words, life expectancy of one generation), the user gets an MP4 video of generational development. <br />
-Check out other pages to find out more about simulation's logic and rules and code documentation!
+Check out other pages to find out more about simulation's logic and rules and code documentation.
