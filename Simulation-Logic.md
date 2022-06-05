@@ -10,7 +10,9 @@ At the end of a life cycle, organisms leave offspring, from 2 to 4. Still, not a
 Mutations also play an important role in population development and genome diversity. A certain percentage of the probability of the offspring's genome being changed is set. In our case, it is 5%.
 # Brain structure
 When each creature is randomly created, it receives a set of genes that consists of eighteen numbers. Each will affect the creature's behavior, decisions and actions. <br />
-Below you can see a finite-state machine that represents brain structure.
+It looks like this: [a, b, x1, y1, dx1, dy1, x2, y2, dx2, dy2, x3, y3, dx3, dy3, x4, y4, dx4, dy4]<br />
+Before every move, an input [E, x, y, dx, dy] is sent to the organism, where E stands for current energy level, x and y for the current position, and dx and dy for the distance to the closest enemy.
+Below you can see a finite-state machine representing brain structure and all the conditions under which the transition from one state to another will take place.
 <p align="center">
   <img 
     src="https://user-images.githubusercontent.com/91615687/172058743-b2bd0af5-e7b6-4ddd-9c2e-44bb7f438127.png"
