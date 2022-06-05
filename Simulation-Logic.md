@@ -5,7 +5,7 @@ As already mentioned, there are two species: predators (the red ones) and preys 
 ### Direction of movement
 The direction is embedded in the genome during the organism's creation, as well as its initial position, the position of the closest enemy and numbers that determine in which direction the creature will tend to move. By their nature, greens tend to move up because there is more light, consequently, they can get more energy there.
 ### Reproducing
-At the end of a life cycle, organisms leave offspring, from 2 to 4. Still, not all of them manage to find a pair. If there isn't an organism of the same species at a certain distance, a creature will not be able to reproduce. Also, each generation consists only of children of the previous generation.
+At the end of a life cycle, organisms leave offspring, from 2 to 4. Also, each generation consists only of children of the previous generation.
 ### Mutations
 Mutations also play an important role in population development and genome diversity. A certain percentage of the probability of the offspring's genome being changed is set. In our case, it is 5%. If this happens, we randomly change one bit in binary genome representation.
 # Brain structure
